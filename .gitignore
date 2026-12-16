@@ -1,0 +1,33 @@
+# diretorios de build
+build/
+build-*/
+build_*/
+
+# artefatos de compilacao
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# cmake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# moc / rcc / uic (gerados pelo Qt)
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# editores / SO
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
